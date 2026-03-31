@@ -10,15 +10,30 @@
   "directories": {
     "test": "tests"
   },
-  "scripts": {},
+  
+  "scripts": {
+    "test": "cucumber-js --require Stepdefinitions/**/*.js --require support/**/*.js",
+    "reports": "allure generate allure-results --clean -o allure-report"
+  },
   "dependencies": {
+    "expect-playwright": "^0.8.0",
     "extent": "^0.4.0",
     "playwright": "^1.58.2",
     "playwright-core": "^1.58.2",
     "undici-types": "^7.18.2"
   },
   "devDependencies": {
+    "@cucumber/cucumber": "^12.7.0",
     "@playwright/test": "^1.58.2",
-    "@types/node": "^25.3.3"
-  }
+    "@types/node": "^25.3.3",
+    "allure-playwright": "^3.6.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kalidosssubramaniyan20/playwright.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Kalidosssubramaniyan20/playwright/issues"
+  },
+  "homepage": "https://github.com/Kalidosssubramaniyan20/playwright#readme"
 }

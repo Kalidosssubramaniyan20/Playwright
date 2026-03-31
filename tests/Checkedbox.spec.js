@@ -25,7 +25,22 @@ test('CheckBox', async({page})=>{
   await page.waitForTimeout(3000);
 
   await page.locator('//select[@id="dropdown-class-example"]').selectOption('Option1');
+
+  const timestamp = new Date().toISOString().replace(/[:.]/g,'-');
+
+
+  await page.screenshot({path:`tests/Screenshot/checkbox-${timestamp}.png`}); 
+
+  //const date = new Date().toISOString();
+  //console.log(date);
+
+  const dateTime = new Date().toISOString().replace(/[:.]/g, '-');
+
+  console.log("Current time:", dateTime);
+
   
     await page.pause();
+
+    //await page.screenshot({ path: 'debug.png' });
 
 });

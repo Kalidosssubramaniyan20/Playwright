@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","9299","Login Test with username : wronguser","chromium","2026-03-31","passed","2026-03-31","","login.spec.js","",""
+"","9960","Login Test with username : pavano1","chromium","2026-03-31","passed","2026-03-31","","login.spec.js","",""
+"","13742","saucepom E2E","chromium","2026-03-31","passed","2026-03-31","","saucepom.spec.js","",""
+"","16128","Web table","chromium","2026-03-31","passed","2026-03-31","","task.spec.js","",""
